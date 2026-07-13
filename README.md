@@ -8,6 +8,7 @@ site that documents a specification.
 | Site | Location | Standalone repo |
 | --- | --- | --- |
 | **new-spec-site** | [`sites/new-spec-site`](sites/new-spec-site) | _(to be created — see below)_ |
+| **msr-child** | [`sites/msr-child`](sites/msr-child) | _(to be created — see below)_ |
 
 ## Adding a new spec site
 
